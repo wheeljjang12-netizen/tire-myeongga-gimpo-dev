@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="color-scheme" content="light"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="타이어명가 김포구래점. 실제 차량 작업 사진으로 살펴보는 타이어와 휠 장착 사례."><title>타이어명가 김포구래점 · 장착 견적</title><link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="style.css"><style>
+.shop-section{max-width:1340px;margin:auto;padding:clamp(36px,6vw,90px) 5%;color:#1b2020}.shop-section h2{font-size:clamp(40px,5.5vw,78px);line-height:1.08;letter-spacing:-.075em}.shop-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;margin-top:32px}.controls{border-top:2px solid;padding-top:18px}.shop-section label,.shop-section legend{font-size:16px;font-weight:700}.controls fieldset{border:0;padding:0;margin:0 0 24px}.choices,.model-list,.quote-actions{display:flex;gap:8px;flex-wrap:wrap}.choices label,.model-list button,.quote-actions button{padding:10px 14px;border:1px solid #a9aeaa;border-radius:4px;cursor:pointer}.choices label:has(:checked){background:#272c29;color:white}.choices input{accent-color:#e1af53}.shop-section input:not([type=radio]),.shop-section select,.shop-section textarea{width:100%;padding:12px;border:1px solid #929890;background:white;color:#171a18;font:inherit;border-radius:3px;margin:6px 0 12px}.model-list button{font-size:14px}.sample-photos{display:grid;grid-template-columns:1.4fr 1fr;gap:4px}.sample-photos img{width:100%;height:100%;aspect-ratio:1.4;object-fit:cover}.shop-section h3{font-size:clamp(22px,2.5vw,34px);margin:7px 0}.shop-section p{margin:12px 0;color:#475147}.shop-section a{text-decoration:underline}.shop-section .primary{display:block;width:fit-content;background:#202621;color:white;font-weight:700;padding:13px 19px;border-radius:3px;margin-top:14px;text-decoration:none}.quote-actions{align-items:center}.quote-actions .primary{margin:0}#quote{margin-top:32px;padding:24px;background:#eff1ec;scroll-margin-top:80px}.quote-fields{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.shop-section textarea{resize:vertical}@media(max-width:760px){.shop-layout{grid-template-columns:1fr;gap:24px}.quote-fields{grid-template-columns:1fr}.shop-section{padding-inline:18px}#quote{padding:17px}.quote-actions{gap:12px}}
+
+.finder-intro{font-size:clamp(16px,1.6vw,21px);max-width:620px;line-height:1.6}
+#browse,#case-panel{scroll-margin-top:86px;max-width:820px;margin-top:32px}
+#browse h3{margin-bottom:16px}#browse details{border-top:1px solid #babeb9}
+#browse summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:750;font-size:19px;padding:14px 2px;list-style:none}
+#browse summary::-webkit-details-marker{display:none}#browse summary:after{content:"▾";color:#41473e}#browse details[open]>summary:after{transform:rotate(180deg)}
+#browse details button:not(.primary){padding:10px 16px;min-height:44px;border:1px solid #858c82;background:white;color:#21261e;border-radius:3px}
+#browse .model-list,#custom{padding:0 0 16px}#case-panel fieldset{border:0;padding:0;margin:18px 0}#case-panel legend{margin-bottom:6px}
+#finder .back{min-height:44px;text-decoration:underline;text-underline-offset:3px;padding:0}
+#results{max-width:740px}#results a{display:inline-block;padding:7px 0}
+
+.fitment-stage{display:none}
+@media(min-width:960px){
+ #header{position:relative;padding-block:17px}
+ .screening{position:relative;background:#0c0e10}
+ .screening .transport{background:#111315;color:#f6f5ef;border-color:#3b3c3d;padding-inline:5vw}
+ .screening .transport a,.screening .transport button{color:#faf9f4}
+ .screening .transport button{background:transparent;border-color:#717477}
+ .screening .transport .track{background:#45484a}.screening .transport .track i{background:#edbe63}
+ #finder{max-width:none;padding:0;display:grid;grid-template-columns:minmax(0,1.26fr) minmax(0,1fr);background:#f8f7f3;align-items:start}
+ .fitment-stage{display:block;position:sticky;top:0;background:#242a2b;color:#fff;padding:clamp(28px,3.8vw,74px) 0 30px;min-width:0}
+ .stage-caption,.fitment-stage figcaption{padding-inline:clamp(22px,3.5vw,64px)}
+ .stage-caption span{font-size:14px;color:#d6dcd7}.stage-caption strong{display:block;font:600 clamp(47px,5.7vw,104px)/1.08 var(--shop-font);letter-spacing:-.075em;margin:8px 0 22px}
+ .stage-frame{background:#181c1d}.stage-frame img{width:100%;height:auto;max-height:68vh;aspect-ratio:4/3;object-fit:contain}
+ .fitment-stage figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:16px;color:#faf9f6;font-size:16px}
+ .stage-tabs{display:flex;gap:14px}.stage-tabs button{min-height:42px;padding:0;color:#c5ccc7;border-bottom:2px solid transparent;font-size:14px}
+ .stage-tabs button[aria-pressed=true]{color:white;border-color:#efc56d}
+ .finder-body{min-width:0;padding:clamp(38px,5vw,96px) clamp(26px,4vw,84px)}
+ #finder h2{font-size:clamp(37px,3.45vw,74px);line-height:1.13}#finder .finder-intro{font-size:17px;line-height:1.7;margin-top:20px}
+ #finder .sample-photos{display:none}
+ #finder #quote{padding:20px 0 0;border-top:2px solid #242a2b;background:transparent}
+ .quote-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #visit .visit-layout{grid-template-columns:1fr 1.25fr;align-items:center}
+}
+
+.portfolio{background:#e4e7e2;color:#19201e;padding:clamp(22px,3vw,55px) 4.5%}
+.work-nav{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:16px;flex-wrap:wrap}
+.work-nav h2{font-size:clamp(29px,3vw,48px)}
+#archive-models,#record-thumbs{display:flex;gap:6px;overflow-x:auto}
+#archive-models button{padding:10px 12px;border-bottom:2px solid transparent;white-space:nowrap}
+#archive-models button[aria-pressed=true]{border-color:#17221c;font-weight:800}
+.record-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:#fff}
+.record-images{background:#252a29;min-width:0}
+#record-photo{width:100%;height:clamp(250px,31vw,490px);object-fit:contain}
+#record-thumbs{padding:8px 12px;justify-content:center}
+#record-thumbs button{padding:0;border:2px solid transparent;min-width:48px}
+#record-thumbs button[aria-pressed=true]{border-color:#efbd5d}
+#record-thumbs img{height:39px;width:53px;object-fit:cover}
+.record-info{padding:clamp(18px,2.8vw,44px);align-self:center}
+.record-info small{letter-spacing:.11em;color:#536054;font-weight:700}
+.record-info h3{font-size:clamp(32px,4vw,66px);margin:7px 0 10px}
+.record-info strong{display:block;border-block:1px solid #d1d5d0;padding:12px 0}
+.record-info p{margin:15px 0 20px;max-width:44ch}
+.record-actions{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.record-actions button{background:#242a25;color:white;padding:12px 18px}.record-actions a{text-decoration:underline}
+#visit{position:relative;isolation:isolate;background:#171d1c;color:#fff}
+#visit:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#141a19 15%,rgba(20,26,25,.93) 41%,rgba(20,26,25,.16) 82%),url('assets/g80-13.jpg') right 54% / cover no-repeat}
+#visit .visit-layout{display:block;max-width:none;padding:32px 4.5%}
+#visit .visit-layout>div{max-width:560px}#visit figure{display:none}
+#visit address,#visit .visit-layout p,#visit .visit-layout span,#visit .contact-copy button{color:#e9eee8}
+#visit .phone{margin-top:9px}#visit .actions{margin-top:10px}#visit .outline{border-color:#cbd1ca;color:white}
+footer{max-width:none;background:#101514;color:white;padding:16px 4.5%;gap:25px}footer p{color:#c4c9c3}
+@media(min-width:960px){
+#finder .fitment-stage{padding:0;position:relative}.stage-caption{position:absolute;inset:auto 0 69px;z-index:1;background:linear-gradient(transparent,rgba(12,18,17,.92));padding:50px 4vw 15px;pointer-events:none}
+.stage-caption strong{font-size:clamp(37px,4vw,76px);margin:2px 0}.stage-frame img{height:clamp(410px,38vw,610px);max-height:none;object-fit:cover}
+.fitment-stage figcaption{margin:0;min-height:69px;padding-block:8px}
+.finder-body{padding:clamp(23px,3vw,48px)}#finder h2{font-size:clamp(35px,3vw,54px)}
+#browse,#case-panel{margin-top:19px}#finder #quote{margin-top:12px}
+}
+@media(max-width:760px){.record-layout{grid-template-columns:1fr}.portfolio{padding:25px 16px}#archive-models{width:100%}#record-photo{height:auto;aspect-ratio:4/3}#visit:before{background:linear-gradient(90deg,rgba(20,26,25,.96),rgba(20,26,25,.83)),url('assets/g80-13.jpg') center/cover}footer{padding:18px;gap:12px}footer p{margin:0}}
+@media(min-width:960px){
+ body{background:#eef0ed}
+ #header{padding:12px 2vw}
+ #main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(350px,1fr);align-items:start;gap:12px;padding:12px 1.4vw}
+ .screening,#finder,.portfolio,#visit{border-radius:10px;overflow:hidden}
+ .screening{align-self:start;position:sticky;top:10px}
+ #campaign-video{height:auto;width:100%;aspect-ratio:16/9}
+ .screening .transport{padding:8px 16px;gap:10px}
+ #finder{display:block;margin:0;background:white;border:1px solid #cfd4cf}
+ #finder{align-self:stretch;display:flex;flex-direction:column}
+ #finder .fitment-stage{margin:0;margin-top:auto;display:grid;grid-template-columns:100px 1fr;order:2;border-top:1px solid #d6dcd4;background:#f0f3ee;color:#202620}
+ #finder .stage-caption{position:static;background:none;padding:10px 12px 0;grid-column:2;grid-row:1}
+ #finder .stage-caption span{color:#4e594e;font-size:12px}
+ #finder .stage-caption strong{font-size:20px}
+ #finder .stage-frame{grid-column:1;grid-row:1/3}
+ #finder .stage-frame img{height:100%;width:100%;object-fit:cover}
+ #finder .fitment-stage figcaption{display:block;grid-column:2;min-height:0;padding:0 12px 8px;color:#29312a;font-size:13px}
+ #finder .stage-tabs button{color:#303c32;min-height:32px}
+ #finder .stage-tabs button[aria-pressed=true]{border-color:#445745}
+ #finder .finder-body{padding:clamp(18px,1.8vw,32px)}
+ #finder h2{font-size:clamp(30px,2.4vw,48px)}
+ #finder .finder-intro{margin:9px 0 15px;line-height:1.45;font-size:16px}
+ #browse h3{font-size:17px;margin:3px 0 9px}
+ #groups{display:grid;grid-template-columns:1fr 1fr;gap:6px;align-items:start}
+ #groups details{background:#f0f3ee;border:1px solid #d6dcd4;border-radius:5px;padding:0 11px}
+ #groups details[open]{grid-column:1/-1}
+ #browse summary{font-size:16px;padding:11px 0}
+ #browse #manual{margin-top:8px}
+ #finder .sample-photos{display:grid}
+ #work,#visit{grid-column:1/-1;position:relative}
+ #work{padding:16px 20px;background:#dce2db}
+ .work-nav{margin-bottom:10px}.work-nav h2{font-size:28px}
+ .record-layout{grid-template-columns:minmax(0,1.55fr) minmax(350px,1fr);border-radius:6px;overflow:hidden}
+ .record-images{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:stretch}
+ #record-photo{grid-column:2;grid-row:1;height:clamp(260px,21vw,400px);object-fit:contain}
+ #record-thumbs{grid-column:1;grid-row:1;flex-direction:column;justify-content:flex-start;align-items:center;padding:8px 0;gap:4px}
+ .record-info{padding:18px 24px}.record-info h3{font-size:34px}
+ #visit .visit-layout{padding:20px 24px}footer{padding:12px 2vw}
+ }
+ /* App-like controls; preserve existing film and case photography. */
+.finder-kicker{margin:0 0 .4rem!important;color:#526256!important;font-size:.875rem;font-weight:750;letter-spacing:.025em}
+#finder .finder-intro{max-width:34ch}
+#finder #browse{margin-top:1rem}
+#finder .service-pick{border:0;padding:0;margin:0 0 .9rem}
+#finder .service-pick legend{margin-bottom:.4rem;color:#36443a;font-size:.9375rem}
+#finder .service-pick button{color:#202922;background:#f4f6f2;border:1px solid #8b998d;border-radius:.5rem;min-height:44px;box-shadow:none}
+#finder .service-pick button[aria-pressed=true]{background:#28382f;color:white;border-color:#28382f}
+#finder #custom{padding:0;margin:0 0 .55rem}
+#finder .model-search{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.45rem;align-items:center;margin:.35rem 0}
+#finder .model-search input,#finder .model-search button{margin:0;min-width:0;min-height:44px}
+#finder .model-search button{max-width:100%;padding:.55rem .8rem;white-space:nowrap}
+#quote #case-reference:not([hidden]){display:flex;align-items:center;gap:.55rem;margin:0 0 .7rem}#quote #include-case{width:1.15rem;min-height:1.15rem;margin:0;accent-color:#28382f}
+#finder .case-facts{display:grid;gap:.2rem;background:#f2f5f0;border:1px solid #d2dbd1;padding:.75rem;border-radius:.5rem}
+#finder .case-facts strong{color:#25332a;font-size:1.125rem}#finder .case-facts p{margin:.15rem 0}
+#finder .finder-quick{display:flex;flex-wrap:wrap;gap:.65rem 1rem;margin-top:.9rem}
+#finder .finder-quick a{display:inline-flex;align-items:center;min-height:44px;color:#273b2e;text-underline-offset:3px}
+@media(max-width:959px){
+ #campaign-video{display:block;height:auto;aspect-ratio:16/9;object-fit:contain}
+ #finder .finder-body{padding-block:1.05rem}
+ #finder h2{font-size:clamp(1.65rem,7vw,2.5rem)}
+ #finder .finder-intro{margin:.5rem 0}
+}
+ .hero-action{background:#171b1a;color:#fff;padding:clamp(16px,1.8vw,30px);text-align:left}
+ .hero-action h1{margin:0 0 14px;font-size:clamp(25px,2.5vw,46px);line-height:1.18;letter-spacing:-.055em;word-break:keep-all}
+ .hero-action h1 span{display:inline-block}
+ .hero-action>div{display:flex;gap:8px;flex-wrap:wrap}
+ .hero-action button{background:#ffcf65;color:#171a17;border:1px solid #ffcf65;border-radius:5px;padding:10px 15px;min-height:44px;font-weight:750}
+ .hero-action button+button{background:transparent;color:#fff;border-color:#8b918c}
+ .screening{display:flex;flex-direction:column;position:relative;top:auto}
+ #campaign-video{order:-1}
+ @media(min-width:960px){#campaign-video{max-height:46svh}}
+ @media(max-width:959px){#campaign-video{max-height:35svh}}
+
+#finder .fitment-stage{display:none}
+#finder{background:#fcfbf8;border:1px solid #dad8d1;border-radius:6px}
+#finder .finder-body{padding:clamp(16px,1.6vw,26px)}
+#finder h2{font-weight:850;letter-spacing:-.07em}
+#finder .finder-intro{margin:5px 0 12px}
+#finder .service-pick{margin-bottom:10px}
+#market{display:flex;border-bottom:1px solid #c5c6bf;gap:18px}
+#market button{color:#61655f;font-weight:700;padding:9px 2px;border-bottom:3px solid transparent}
+#market button[aria-pressed=true]{color:#151b17;border-color:#a74421}
+#maker-title{font-size:16px;margin:10px 0}
+#groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-height:200px;overflow:auto;scrollbar-width:thin}
+#groups button{display:flex;align-items:center;justify-content:space-between;text-align:left;padding:8px;min-height:43px;font-size:15px;font-weight:650;border:1px solid #d9d9d2;background:#fff;color:#1c231e}
+#groups button:hover,#groups button:focus-visible{border-color:#82592f;background:#fff5df}
+#groups small{font-size:10px;color:#74471b}
+#finder #custom{margin-top:12px}#finder .finder-quick{margin:3px 0 0}#finder .finder-quick a{min-height:32px}
+#work{background:#eeeae1;color:#20231f;border-radius:0;padding:clamp(16px,2.4vw,38px)}
+#work .work-nav{border-bottom:1px solid #888b80;margin:0;padding-bottom:9px}
+#work .work-nav h2{font-size:clamp(20px,1.8vw,31px);letter-spacing:-.06em}
+#archive-models button{font-size:14px;color:#40443d}
+#archive-models button[aria-pressed=true]{color:#1c211d;border-color:#aa512d}
+#work .record-layout{display:flex;flex-direction:column;background:transparent;border-radius:0}
+#work .record-info{order:-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,1fr);column-gap:30px;align-self:stretch;align-items:center;padding:clamp(14px,1.9vw,30px) 0}
+#record-brand{grid-column:1;letter-spacing:.1em;font-size:12px}
+#work #record-title{grid-column:1;grid-row:2/4;font-size:clamp(40px,5.7vw,88px);line-height:1.04;letter-spacing:-.065em;margin:3px 0}
+#work #record-fit{grid-column:2;grid-row:1/3;font-size:clamp(20px,2vw,34px);border:0;padding:0;letter-spacing:-.055em}
+#work #record-story{grid-column:2;grid-row:3;margin:4px 0;font-size:15px;max-width:64ch}
+#work .record-actions{grid-column:1/-1;margin-top:10px}
+#work .record-actions button{background:#252b25;color:white;border-radius:2px}
+#work .record-images{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:4px;background:transparent}
+#work #record-photo,#work .detail-shot{grid-row:1;grid-column:1;width:100%;height:clamp(260px,32vw,560px)}
+#work #record-photo,#work .detail-shot img{object-fit:cover;object-position:center 55%}
+#work .detail-shot{grid-column:2;position:relative;margin:0;overflow:hidden}
+.detail-shot img{display:block;width:100%;height:100%}
+.detail-shot figcaption{position:absolute;bottom:12px;left:12px;background:#20251ff0;color:white;padding:4px 9px;font-size:13px}
+#work #record-thumbs{grid-column:1/-1;grid-row:2;flex-direction:row;justify-content:start;padding:5px 0;background:transparent}
+#work #record-thumbs button[aria-pressed=true]{border-color:#ac5029}
+#visit{border-radius:0}#visit .visit-layout{padding:clamp(22px,3vw,48px)}
+@media(max-width:760px){
+ #work .record-info{grid-template-columns:1fr;gap:4px}
+ #work #record-title,#work #record-fit,#work #record-story,#work .record-actions{grid-column:1;grid-row:auto}
+ #work #record-title{font-size:44px}
+ #work #record-photo,#work .detail-shot{height:clamp(135px,39vw,285px)}
+ #work .record-images{grid-template-columns:1.4fr 1fr}
+ #groups{max-height:210px}
+}
+#archive-count{margin:4px 0 0;font-size:14px;color:#4c5049}.archive-blog{font-size:14px;text-decoration:underline;text-underline-offset:3px}#quote .talk-note{color:#36583e;font-weight:700;margin:10px 0}
+#record-variants,.photo-controls,.case-options{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+#record-variants button,.photo-controls button,.case-options button{font:inherit;font-size:14px;border:1px solid #868a7e;background:#faf9f6;color:#283128;border-radius:4px;padding:9px 13px;min-height:44px}
+#record-variants button[aria-pressed=true],.photo-controls button[aria-pressed=true],.case-options button[aria-pressed=true]{background:#253329;color:#fff}
+#work .detail-shot figcaption{display:none}
+#work .photo-controls{grid-row:2;grid-column:1/-1;margin:3px 0}
+#work #record-thumbs{grid-row:3}
+#work #record-photo,#work .detail-shot{height:auto;aspect-ratio:4/3;align-self:center}
+#work #record-photo,#work .detail-shot img{object-fit:contain}
+#work .record-images{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+@media(max-width:760px){#work .record-images{grid-template-columns:minmax(0,1fr)}#work .detail-shot{display:none}}
+.archive-picker{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700}#work select#archive-models{display:block;width:auto;min-width:165px;min-height:44px;background:#fff;border:1px solid #999c91;color:#252a23;padding:6px 10px;font:inherit}.recent-label{font-weight:750;margin:14px 0 3px}.recent-label small{font-weight:400;color:#4c5247;margin-left:8px}#record-variants a{display:inline-flex;align-items:center;color:#263426;border-bottom:1px solid #828b79;padding:9px 8px;font-size:14px}#work .record-layout[hidden]{display:none}
+#older-records{margin:8px 0}#older-records summary{cursor:pointer;padding:8px 0}#older-list{display:flex;flex-wrap:wrap;gap:8px}#older-list a,#older-list button{padding:8px;text-decoration:underline}
+#work .expand-photo{width:100%;padding:0;display:block;cursor:zoom-in}#open-main{grid-row:1;grid-column:1;align-self:center}
+#photo-view{border:0;background:#161a18;color:white;padding:8px;max-width:98vw;width:fit-content;max-height:96dvh;margin:auto}
+#photo-view::backdrop{background:#070907e8}.viewer-stage img{display:block;object-fit:contain;width:min(90vw,980px);height:min(72dvh,740px)}
+.viewer-bar{display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 0}.viewer-bar button{color:white;border:1px solid #8a9489;padding:8px;min-height:44px}.viewer-bar span{font-size:14px;text-align:center}
+
+/* Complete on-site work gallery: controls remain outside every image. */
+#photo-view{width:min(1180px,98vw);max-height:96dvh;padding:12px;overflow:hidden;box-sizing:border-box}
+.viewer-stage{display:flex;align-items:center;justify-content:center;background:#111613;min-height:0}
+.viewer-stage img{width:100%;height:min(74dvh,760px);object-fit:contain;touch-action:pan-y pinch-zoom}
+.viewer-bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;padding:12px 0 0;position:static;background:#161a18}
+.viewer-bar span{flex-basis:100%;order:-1;margin:0;font-size:14px;line-height:1.4}
+.viewer-bar button{min-height:44px;padding:8px 16px;background:#252e27;border:1px solid #88968b;color:#fff;font-size:14px}
+#work .record-images .detail-shot{display:block}#work .detail-shot img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+#work .photo-controls,#work #record-thumbs{position:static;grid-column:1/-1}
+#work #record-thumbs{flex-direction:row;justify-content:flex-start;overflow:auto;max-height:90px;padding:10px;gap:8px}
+#record-thumbs button{flex:0 0 70px}#record-thumbs img{width:66px;height:50px;object-fit:cover}
+#record-variants button,#older-list button{min-height:44px;text-decoration:none;text-align:left}
+#record-photo,#wheel-detail{cursor:zoom-in}.sample-photos button{padding:0}
+@media(max-width:760px){#work .record-images{display:grid;grid-template-columns:minmax(0,1fr)}#work .detail-shot{grid-row:2;grid-column:1;margin:0 auto;width:min(62%,280px)}#work .photo-controls{grid-row:3}#work #record-thumbs{grid-row:4}.viewer-stage img{height:calc(82dvh - 112px);width:100%}#photo-view{padding:8px;max-height:96dvh}.viewer-bar button{flex:1;padding:8px 7px}.viewer-bar{gap:5px}.viewer-bar span{font-size:13px}#record-variants,#older-list{display:grid;grid-template-columns:1fr}}
+/* Shared typography for the live storefront. */
+#shop-home {
+  --shop-font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-family: var(--shop-font);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+#shop-home :is(button,input,textarea,select,option,.stage-caption strong,.brand,.phone) {font-family:var(--shop-font)}
+#shop-home :is(h1,h2,h3,h4), #shop-home #main :is(h1,h2,h3,h4) {font-weight:700;letter-spacing:-.02em}
+#shop-home p {font-weight:400;line-height:1.6}
+#shop-home :is(button,.button,.primary,.header-contact,summary),
+#shop-home #main :is(button,.button,.primary,summary) {font-weight:600;letter-spacing:-.01em}
+#shop-home :is(.phone,a[href^="tel:"],#record-fit,#stage-spec,#message,#selection,#model,#year,#quantity,#visit-day,.case-facts strong),
+#shop-home #work #record-fit,
+#shop-home #record-variants :is(a,button),#shop-home #older-list :is(a,button),#shop-home .case-options button {letter-spacing:0;font-variant-numeric:lining-nums tabular-nums}
+#shop-home :is(#record-variants,#older-list){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:10px}
+#shop-home :is(#record-variants,#older-list) button{display:grid;grid-template-columns:1fr;align-content:start;border:1px solid #b8bab4;border-radius:5px;padding:0;overflow:hidden;text-align:left;max-width:440px;width:100%}
+.job-preview{display:grid;grid-template-columns:1.65fr 1fr;gap:2px;background:#ddd}
+.job-preview img{display:block;width:100%;height:clamp(76px,8vw,120px);object-fit:cover}
+.job-caption{display:grid;gap:4px;padding:10px 12px}.job-caption strong{font-size:16px;line-height:1.3}.job-caption small{font-size:13px;color:inherit}
+@media(max-width:620px){#shop-home :is(#record-variants,#older-list){grid-template-columns:1fr;gap:6px}#shop-home :is(#record-variants,#older-list) button{grid-template-columns:36% 1fr;align-items:center;max-width:none}.job-preview img{height:64px}.job-caption{padding:6px 10px}}
+
+@media (max-width:959px){
+  html,body#shop-home{max-width:100%;overflow-x:clip;overscroll-behavior-x:none}
+  #main,.screening,.hero-action,#main>section,.finder-body,#work .record-layout,#work .record-images{min-width:0;max-width:100%;box-sizing:border-box}
+  .hero-action h1{font-size:clamp(22px,6.8vw,25px);white-space:normal;overflow-wrap:anywhere;line-height:1.28}
+  .hero-action h1 span{display:block}
+  .hero-action>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-action button{min-width:0;white-space:normal;overflow-wrap:anywhere;padding-inline:6px}
+  #main #record-thumbs{min-width:0;max-width:100%;overscroll-behavior-x:contain}
+}
+@font-face{
+  font-family:'Gmarket Sans';
+  src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@master/GmarketSansMedium.woff') format('woff');
+  font-weight:500;font-style:normal;font-display:swap;
+}
+@font-face{
+  font-family:'Gmarket Sans';
+  src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@master/GmarketSansBold.woff') format('woff');
+  font-weight:700;font-style:normal;font-display:swap;
+}
+#shop-home #main .hero-action h1{font-family:'Gmarket Sans',var(--shop-font);font-weight:500}
+#shop-home #finder h2,#shop-home #work h2{font-family:'Gmarket Sans',var(--shop-font);font-weight:700}
+</style></head>
+<body id="shop-home">
+<a class="skip" href="#main">본문 바로가기</a>
+<header id="header"><a class="brand" href="#" aria-label="타이어명가 김포구래점 홈"><b>타이어<span>명가</span><i></i></b><small>김포구래점</small></a><nav id="navigation" aria-label="주 메뉴"><a href="#finder">타이어·휠 찾기</a><a href="#work">작업 사진</a><a href="#visit">매장 안내</a></nav><a class="header-contact" target="_top" href="tel:+821062600277">전화 상담</a><button class="menu" aria-controls="navigation" aria-expanded="false">메뉴</button></header>
+<main id="main">
+<section class="screening" aria-label="브랜드 필름">
+<div class="hero-action"><h1>내 차 타이어·휠, <span>실제 장착 사례부터 보세요</span></h1><div><button type="button" data-intent="tire">타이어 교체 견적</button><button type="button" data-intent="wheel">내 차 휠 장착 사진</button></div></div>
+<video id="campaign-video" muted playsinline loop preload="metadata" poster="assets/brand-film-gmarket-poster.jpg" src="assets/brand-film-gmarket.mp4" aria-label="차량 외관에서 타이어 트레드와 분리되는 휠로 이어지는 타이어명가 필름"></video>
+<div class="transport"><div class="track" aria-hidden="true"><i></i></div><button id="motion" type="button">영상 재생</button><button id="audio" type="button" aria-pressed="false">소리 켜기</button></div></section>
+<section id="finder" class="shop-section">
+<figure class="fitment-stage"><div class="stage-caption"><span id="stage-kind">대표 장착 사례</span><strong id="stage-model">Kia EV6</strong></div><div class="stage-frame"><img id="stage-photo" src="assets/ev6-07.jpg" width="740" height="555" alt="EV6 장착 차량"></div><figcaption><span id="stage-spec">EV9 순정휠 · 19인치</span><div class="stage-tabs" aria-label="작업 사진 선택"><button data-frame="vehicle" aria-pressed="true">차량 전체</button><button data-frame="wheel" aria-pressed="false">휠 상세</button></div></figcaption></figure>
+<div class="finder-body">
+
+<h2>내 차 찾기</h2>
+<p class="finder-intro">제조사를 고르거나 모델명을 입력하세요.</p>
+<div id="browse">
+<fieldset class="service-pick"><legend>어떤 작업이 필요하세요?</legend><div class="choices">
+<button type="button" data-choose-job="0" aria-pressed="false">타이어 교체</button><button type="button" data-choose-job="1" aria-pressed="false">휠 교체</button>
+</div></fieldset>
+
+<div id="market" aria-label="국산·수입 선택"></div><button id="maker-back" class="back" hidden>‹ 제조사 다시 선택</button><h3 id="maker-title">제조사 선택</h3><div id="groups"></div>
+<form id="custom"><label for="model">내 차 모델명</label><div class="model-search"><input id="model" maxlength="70" required placeholder="포터2, G80, EV6" enterkeyhint="search" autocomplete="off"><button type="submit" class="primary">차종 찾기</button></div></form><div class="finder-quick"><a href="tel:+821062600277" target="_top">전화 상담</a><a href="#visit">매장 위치·방문 안내</a></div>
+</div>
+<div id="case-panel" hidden><button class="back" id="back-model">‹ 모델 선택으로 돌아가기</button><p id="trail"></p><h3 id="car-title"></h3>
+<fieldset><legend>원하는 작업</legend><div class="choices"><label><input type="radio" name="job" value="타이어 교체" checked>타이어 교체</label><label><input type="radio" name="job" value="휠 교체">휠 교체</label></div></fieldset>
+<div id="results" aria-live="polite"></div></div>
+<section id="quote" hidden><button class="back" id="back-case">‹ 장착 사례로 돌아가기</button><h3>장착 견적·방문 문의</h3><p id="selection"></p><div class="quote-fields"><label>연식 (선택)<input id="year" inputmode="numeric" maxlength="4" placeholder="예: 2022"></label><label>수량<select id="quantity"><option>상담 후 결정</option><option>1개</option><option>2개</option><option>4개</option></select></label><label>희망 방문일 (선택)<input id="visit-day" type="date"></label></div><label id="case-reference" hidden><input type="checkbox" id="include-case"> 본 작업 사례를 참고로 넣기</label><label for="message">매장에 보낼 내용</label><textarea id="message" rows="5" readonly></textarea><p class="talk-note">네이버 톡톡 상담 연결 예정</p><div class="quote-actions"><a class="primary" id="sms" target="_top">견적 문자 작성</a><button id="copy-quote">내용 복사</button><a href="tel:+821062600277" target="_top">전화 상담</a></div><p role="status" id="quote-status"></p><p>매장에서 장착 가능 여부와 총액을 확인한 후 방문 일정을 확정합니다.</p></section></div></section>
+<section id="work" class="portfolio"><div class="work-nav"><div><h2>실차 장착 갤러리</h2><p id="archive-count"></p></div><a class="archive-blog" href="https://m.blog.naver.com/gimpotire" target="_top">블로그 작업 더 보기 ↗</a><label class="archive-picker">작업 차종 <select id="archive-models"></select></label></div>
+<p class="recent-label"><span id="recent-car"></span> 최근 작업 <small>사진을 누르면 이 화면에서 크게 볼 수 있습니다</small></p><div id="record-variants" aria-label="같은 차종의 작업 선택"></div><details id="older-records"><summary></summary><div id="older-list"></div></details><div class="record-layout"><div class="record-images"><button class="expand-photo" id="open-main" aria-label="선택한 사진 크게 보기"><img id="record-photo" width="740" height="555" alt=""></button><figure class="detail-shot"><button class="expand-photo" id="open-detail" aria-label="휠 상세 사진 크게 보기"><img id="wheel-detail" alt=""></button><figcaption>휠 디테일</figcaption></figure><div class="photo-controls"><button id="whole-view" type="button">차량 전체 보기</button><button id="wheel-view" type="button">장착 휠 보기</button></div><div id="record-thumbs" aria-label="상세 사진 선택"></div></div>
+<article class="record-info"><small id="record-brand"></small><h3 id="record-title"></h3><strong id="record-fit"></strong><p id="record-story"></p><div class="record-actions"><button class="primary" id="record-quote">이 작업 견적 문의</button><a id="record-blog" target="_top">블로그 작업 원문</a></div></article></div></section>
+<section id="visit" class="visit-section"><div class="section visit-layout"><div><h2>김포 구래점</h2><address>경기도 김포시 양촌읍 김포한강10로 258</address><p>영업시간 08:30–18:00 <span class="muted">· 방문 전 전화 확인</span></p><a class="phone" target="_top" href="tel:+821062600277">010-6260-0277</a><div class="actions"><a class="button red" target="_top" href="tel:+821062600277">전화 상담하기</a><a class="button outline" href="https://map.naver.com/p/entry/place/1821811647" target="_top" rel="noopener">네이버 지도</a></div><div class="contact-copy"><button type="button" data-copy="010-6260-0277">전화번호 복사</button><button type="button" data-copy="경기도 김포시 양촌읍 김포한강10로 258">주소 복사</button><button type="button" data-copy="https://map.naver.com/p/entry/place/1821811647">지도 링크 복사</button><button type="button" data-copy="https://m.blog.naver.com/gimpotire">블로그 링크 복사</button></div><p id="copy-status" role="status"></p><input id="copy-value" hidden readonly aria-label="길게 눌러 복사할 내용"></div><figure><img src="assets/g80-13.jpg" width="740" height="555" alt="타이어명가 김포구래점 매장 외관과 출입구" loading="lazy"><figcaption>김포한강10로 대로변에 위치한 김포구래점</figcaption></figure></div></section>
+</main><dialog id="photo-view" aria-labelledby="photo-caption"><div class="viewer-stage"><img id="large-photo" alt=""></div><div class="viewer-bar"><button id="viewer-whole">전체 보기</button><button id="prev-photo">이전</button><span id="photo-caption" aria-live="polite"></span><button id="next-photo">다음</button><button id="close-photo" autofocus>닫기</button></div></dialog>
+<footer><a class="brand" href="#"><b>타이어<span>명가</span><i></i></b><small>김포구래점</small></a><p>김포구래점 작업 사진 · 타이어 및 휠 장착 상담</p><a href="https://m.blog.naver.com/gimpotire" target="_top" rel="noopener">NAVER BLOG</a></footer>
+<script src="gallery-data.js"></script><script>
+'use strict';
+const cases=[
+ {id:'ev6',category:'suv',brand:'KIA · ELECTRIC',name:'EV6',spec:'EV9 순정휠 · 19인치',description:'평택에서 방문한 EV6의 EV9 순정 19인치 휠 교체 작업입니다. 차량 전체 모습과 앞뒤 휠의 장착 사진을 함께 확인할 수 있습니다.',post:'224471380981',vehicle:'ev6-07',wheel:'ev6-02',photos:['ev6-07','ev6-08','ev6-02','ev6-05','ev6-06']},
+ {id:'g80',category:'sedan',brand:'GENESIS · SEDAN',name:'제네시스 G80',spec:'미쉐린 투어 올시즌 · 19인치',description:'장기동에서 방문한 G80의 타이어 교체 사례입니다. 블로그에 기록된 규격은 전륜 245/40 R19, 후륜 275/35 R19입니다.',post:'224468919870',vehicle:'g80-11',wheel:'g80-09',photos:['g80-11','g80-12','g80-09','g80-07','g80-05']},
+ {id:'palisade',category:'suv',brand:'HYUNDAI · SUV',name:'팰리세이드',spec:'피렐리 스콜피온 MS · 265/45 R21',description:'마산동에서 방문한 팰리세이드의 피렐리 타이어 교체 사례입니다. 스콜피온 MS 265/45 R21 규격의 제품과 장착 결과를 기록했습니다.',post:'224471331321',vehicle:'palisade-07',wheel:'palisade-06',photos:['palisade-07','palisade-08','palisade-06','palisade-05','palisade-03']},
+ {id:'casper',category:'compact',brand:'HYUNDAI · COMPACT',name:'캐스퍼',spec:'CE28 st. 휠 · 15인치 인치다운',description:'마산동에서 방문한 캐스퍼의 15인치 휠·타이어 인치다운 작업입니다. CE28 스타일 휠과 실제 차량의 장착 모습을 담았습니다.',post:'224449798494',vehicle:'casper-14',wheel:'casper-10',photos:['casper-14','casper-15','casper-10','casper-01','casper-07']},
+ {id:'ray',category:'compact',brand:'KIA · COMPACT',name:'레이',spec:'BBS RS st. 휠 · 15인치',description:'장기동에서 방문한 레이의 BBS RS 스타일 15인치 휠 교체 작업입니다. 기존 타이어를 사용한 사례이며, 장착 조건에 관한 자세한 내용은 블로그 원문을 확인해 주세요.',post:'224275159204',vehicle:'ray-10',wheel:'ray-03',photos:['ray-10','ray-11','ray-03','ray-06','ray-07']},
+ {id:'porter',category:'truck',brand:'HYUNDAI · COMMERCIAL',name:'포터2 LPi',spec:'부카휠 · 12P 타이어 교체',description:'인천 계양에서 방문한 포터2 LPi의 휠·타이어 교체 작업입니다. 부카휠 제품과 전후륜 장착 사진, 차량 전체 모습을 담았습니다.',post:'224445250564',vehicle:'porter-17',wheel:'porter-01',photos:['porter-17','porter-18','porter-01','porter-11','porter-14']}
+];
+const casper=cases.find(c=>c.id==='casper');
+const archive=galleryRecords;
+const ledger={"224477612661":["포터2","2026-11-18","메소드(어쏠트 AMS 표기)"],"224475268076":["포터2","2026-11-17","머드락 AMS"],"224476807317":["PV5","2026-11-16","ADV1 스타일 · 16인치"],"224472618821":["캐스퍼 가솔린","2026-11-13","CE28 스타일 · 15인치"],"224471380981":["EV6","2026-11-11","EV9 · 19인치"],"224470017787":["봉고3","2026-11-09","ASA(세부 모델 미확인)"],"224464341234":["봉고3","2026-11-04","머드락 AMS"],"224458678958":["캐스퍼 가솔린","2026-10-30","TE37 스타일 · 16인치"],"224449798494":["캐스퍼 가솔린","2026-10-22","CE28 스타일 · 15인치"],"224445250564":["포터2","2026-10-18","부카"],"224441066404":["EV6","2026-10-14","EV9 · 19인치"],"224440043228":["그랜저 IG","2026-10-13","렌소 · 17인치"],"224436881498":["봉고3","2026-10-10","THE-3 · 14인치"],"224430225723":["포터2","2026-10-03","부카"],"224427895468":["카니발","2026-10-01","휠 교체 · 20인치"],"224423722326":["스파크","2026-09-28","ADV1 st. · 15인치"],"224423637925":["봉고3","2026-09-27","타쿠마 AMS"],"224415840747":["포터2","2026-09-19","머드락 AMS"],"224412126863":["다마스","2026-09-15","아비도 지겐 · 13인치"],"224409923063":["봉고3","2026-09-13","머드락 AMS"],"224406883586":["다마스","2026-09-10","F2 아토 · 13인치"],"224402393630":["PV5","2026-09-06","메소드 · 16인치"],"224395798033":["봉고3","2026-09-01","메소드(어쏠트 AMS 표기)"],"224395811606":["그랜저 TG","2026-08-31","휠 교체 · 18인치"],"224394775256":["벤츠 SLK","2026-08-30","63AMG 스타일 · 18인치"],"224393993552":["포터2","2026-08-29","타이탄"],"224389404888":["PV5","2026-08-26","BBS CS · 18인치"],"224377109336":["다마스","2026-08-13","휠 교체 · 13인치"],"224376088366":["액센트","2026-08-12","TE37 스타일 · 16인치"],"224370806378":["봉고3","2026-08-07","루피노 하드 · 16인치"],"224356381748":["포터2","2026-07-24","메소드(어쏠트 AMS 표기)"],"224350003660":["PV5","2026-07-20","메소드"],"224347136073":["포터2","2026-07-18","타쿠마(세부 모델 미확인)"],"224343462808":["포터2","2026-07-17","부카"],"224343215798":["포터2","2026-07-15","메소드(어쏠트 AMS 표기)"],"224345978622":["봉고3","2026-07-14","머드락 AMS"],"224335971570":["캐스퍼 EV","2026-07-04","휠 교체 · 15인치"],"224335081668":["봉고3","2026-07-03","메소드(어쏠트 AMS 표기)"],"224333887092":["스파크","2026-07-02","TE37 st. · 16인치"],"224332678796":["캐스퍼 EV","2026-07-01","순정휠 · 17인치"],"224330833678":["다마스","2026-06-29","휠 교체 · 13인치"],"224320647107":["봉고3","2026-06-19","전륜 단조(모델 미확인) + 후륜 THE-3 · 14인치"],"224317341420":["포터2","2026-06-16","머드락 AMS"],"224314589815":["포터2","2026-06-13","부카"],"224311558566":["포터2","2026-06-10","부카"],"224310293204":["캐스퍼 가솔린","2026-06-09","BBS RS 스타일 · 15인치"],"224305548623":["봉고3","2026-06-04","전륜 단조(모델 미확인) + 후륜 THE-3 · 17.5인치"],"224296656375":["포터2","2026-05-26","머드락 AMS"],"224293136410":["포터2","2026-05-22","부카"],"224288801745":["봉고3","2026-05-18","부카"],"224282715166":["다마스","2026-05-12","휠 교체 · 13인치"],"224279752814":["캐스퍼 EV","2026-05-09","휠 교체 · 15인치"],"224275159204":["레이","2026-05-05","BBS RS 스타일 · 15인치"],"224272201052":["그랜저 GN7","2026-05-02","휠 교체 · 20인치"],"224271313601":["PV5","2026-05-01","메소드 · 16인치"],"224267814953":["모닝","2026-04-28","TE37 스타일 · 14인치"],"224264490088":["캐스퍼 가솔린","2026-04-25","BBS RS 스타일 · 15인치"],"224259612353":["모닝","2026-04-21","휠 교체 · 14인치"],"224258482080":["G80","2026-04-20","휠 교체 · 19인치"],"224254748198":["포터2","2026-04-18","머드락 AMS"],"224253316074":["모닝","2026-04-16","휠 교체"],"224248628229":["K3","2026-04-11","휠 교체 · 16인치"],"224243553626":["아우디 A7","2026-04-07","휠 교체 · 22인치"],"224235851790":["모닝","2026-04-04","TE37 스타일 · 16인치"],"224235825431":["포터2","2026-04-03","무대포"],"224235425737":["포터2","2026-04-01","RSM"],"224227548939":["스파크","2026-03-25","BBS RS st. · 14인치"],"224213471458":["포터2","2026-03-15","머드락 AMS"],"224214967543":["스파크","2026-03-14","P1 레이싱 st. · 15인치"],"224212273014":["PV5","2026-03-13","휠 교체 · 19인치"],"224212243149":["볼보 XC90","2026-03-12","휠 교체 · 19인치"],"224207583439":["포터2","2026-03-07","머드락 AMS"],"224201049712":["ST1","2026-03-02","머드락 AMS · 17인치"],"224196407566":["마티즈","2026-02-27","TE37 스타일 · 14인치"],"224195044846":["봉고3","2026-02-26","ASA(세부 모델 미확인)"],"224192527905":["이토비","2026-02-24","TE37 스타일 · 14인치"],"224192475617":["포터2","2026-02-23","부카"],"224190309699":["크루즈","2026-02-21","텐조R 스타일 · 18인치"],"224184459950":["스파크","2026-02-15","TE37 st. · 14인치"],"224173718534":["스파크","2026-02-06","CE28 st. · 15인치"],"224171285475":["스타리아","2026-02-04","타쿠마 · 18인치"],"224166226016":["봉고3","2026-01-31","ASA(세부 모델 미확인)"],"224163782049":["봉고3","2026-01-29","타이탄 AMS"],"224162388227":["BMW 3시리즈","2026-01-28","BBS RS 스타일 · 18인치"],"224151598919":["스파크","2026-01-19","BBS RS 표기(정품·스타일 여부 미확인) · 14인치"],"224140110707":["봉고3","2026-01-09","머드락 AMS"],"224137403749":["아반떼 CN7","2026-01-07","순정휠 · 18인치"],"224112740321":["봉고3","2025-12-17","전륜 단조(모델 미확인) + 후륜 THE-3 · 17.5인치"],"224104441236":["G80","2025-12-12","휠 교체 · 20인치"],"224103305350":["포터2","2025-12-10","부카"],"224100925625":["포터2","2025-12-07","BMW 순정(세부 모델 미확인) · 18인치"],"224095315479":["포터2","2025-12-02","부카"],"224092032412":["봉고3","2025-11-29","부카"],"224468919870":["G80","2026-11-08","미쉐린 투어 올시즌 · 19인치"],"224471331321":["팰리세이드","2026-11-10","피렐리 스콜피온 MS · 21인치"]};
+const extraPhotos=galleryPhotoPaths;
+const newest=(a,b)=>ledger[b.post][1].localeCompare(ledger[a.post][1])||b.post.localeCompare(a.post);
+function sampleLabel(entry){return ledger[entry.post][1].replaceAll('-','.')+' · '+ledger[entry.post][2];}
+function cleanStory(item){
+ return item.description.replace(/^.*?에서 방문한 /,'').replace(/^(검단|통진) 캐스퍼/,'캐스퍼').replace(/^(EV6|G80|레이|캐스퍼|포터2 LPi|팰리세이드)의 /,'');
+}
+function matchingRecord(job){
+ const matches=c=>c.id===current.id && (services[c.id]||[0,1]).includes(job);
+ return archive.find(c=>matches(c)&&c.post===current.post)||archive.filter(matches).sort(newest)[0];
+}
+const $=s=>document.querySelector(s);
+const menu=$('.menu');menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',open);$('#navigation').classList.toggle('open',open)});document.querySelectorAll('#navigation a').forEach(a=>a.addEventListener('click',()=>{menu.setAttribute('aria-expanded','false');$('#navigation').classList.remove('open')}));
+const film = $('#campaign-video');
+const motion = $('#motion');
+const audio = $('#audio');
+const progress = $('.track i');
+function updatePlayback() {
+  motion.textContent = film.paused ? '영상 재생' : '일시정지';
+  audio.textContent = film.muted ? '소리 켜기' : '소리 끄기';
+  audio.setAttribute('aria-pressed', String(!film.muted));
+}
+async function startFilm() {
+  try { await film.play(); }
+  catch { updatePlayback(); }
+}
+motion.addEventListener('click', () => film.paused ? startFilm() : film.pause());
+audio.addEventListener('click', () => {
+  film.muted = !film.muted;
+  if (!film.muted && film.paused) startFilm();
+  updatePlayback();
+});
+film.addEventListener('play', updatePlayback);
+film.addEventListener('pause', updatePlayback);
+film.addEventListener('timeupdate', () => {
+  if (film.duration) progress.style.transform = 'scaleX(' + film.currentTime / film.duration + ')';
+});
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) startFilm();
+
+
+document.querySelector('.contact-copy').addEventListener('click', async event => {
+  const button = event.target.closest('[data-copy]');
+  if (!button) return;
+  const value = button.dataset.copy;
+  const input = $('#copy-value');
+  const status = $('#copy-status');
+  try {
+    await navigator.clipboard.writeText(value);
+    input.hidden = true;
+    status.textContent = '복사했습니다. ' + value;
+  } catch {
+    input.value = value;
+    input.hidden = false;
+    input.focus();
+    input.select();
+    input.setSelectionRange(0, value.length);
+    status.textContent = '아래 내용을 길게 눌러 복사하세요.';
+  }
+});
+
+const model = $('#model');
+const services = {g80:[0],palisade:[0],porter:[0,1],ev6:[1],casper:[1],ray:[1]};
+const brands = {g80:'제네시스',palisade:'현대',porter:'현대',ev6:'기아',casper:'현대',ray:'기아'};
+const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[\s\-_.]/g,'');
+const modelAliases = {
+  porter:['포터','포터2','포터II','현대포터','현대포터2','현대 포터II','포터 LPG','포터2 LPG','현대 포터2 LPi'],
+  g80:['G80','제네시스G80','Genesis G80'],
+  ev6:['EV6','기아 EV6','Kia EV6'],
+  palisade:['팰리세이드','펠리세이드','현대 팰리세이드','Hyundai Palisade'],
+  casper:['캐스퍼','케스퍼','현대 캐스퍼','Hyundai Casper'],
+  ray:['레이','기아 레이','Kia Ray']
+};
+const catalogNames={
+ '캐스퍼 가솔린':['캐스퍼'], '캐스퍼 EV':['캐스퍼 일렉트릭'], '봉고3':['봉고','기아 봉고3'],
+ '아반떼 CN7':['아반떼'], '그랜저 GN7':['그랜저'], '그랜저 IG':['그랜저'], '그랜저 TG':['그랜저'],
+ '액센트':['엑센트'], 'BMW 3시리즈':['3시리즈'], '아우디 A7':['A7'], '볼보 XC90':['XC90'], '벤츠 SLK':['SLK']
+};
+function matchModel(name,maker='') {
+  const key=normalize(name);
+  if(!key)return undefined;
+  const names=item=>{
+    const car=ledger[item.post][0];
+    return [car,item.name,...(catalogNames[car]||[]),...(car==='캐스퍼 EV'?[]:modelAliases[item.id]||[])];
+  };
+  return archive.filter(item=>names(item).some(value=>normalize(value)===key ||
+    (maker && normalize(value)===normalize(maker+name)))).sort(newest)[0];
+}
+const jobLabels=['타이어 교체','휠 교체'];
+let selectedCase;
+const quoteDrafts=new Map();
+let draftSerial=0;
+const newDraft=()=>Date.now().toString(36)+'-'+(++draftSerial);
+function loadQuote(){
+  const draft=quoteDrafts.get(current.draftId)||{};
+  $('#year').value=draft.year||'';
+  $('#quantity').selectedIndex=draft.quantity??0;
+  $('#visit-day').value=draft.visit||'';
+  $('#case-reference').hidden=!selectedCase;
+  $('#include-case').checked=!!selectedCase && !!draft.references?.[current.job];
+}
+function saveQuote(){
+  if(current.step!=='quote' || !current.draftId)return;
+  const previous=quoteDrafts.get(current.draftId)||{};
+  quoteDrafts.set(current.draftId,{
+    year:$('#year').value,quantity:$('#quantity').selectedIndex,visit:$('#visit-day').value,
+    references:{...previous.references,[current.job]:$('#include-case').checked}
+  });
+  updateMessage();
+}
+const groups = {sedan:'세단',suv:'SUV',compact:'경차',truck:'상용차'};
+const catalog={"국산차":{"현대":["캐스퍼","아반떼","쏘나타","그랜저","코나","투싼","싼타페","팰리세이드","아이오닉","아이오닉 5","아이오닉 6","아이오닉 9","넥쏘","스타리아","스타렉스","포터2","베뉴","베라크루즈","맥스크루즈","테라칸","갤로퍼","트라제 XG","라비타","아토스","클릭","엑센트","베르나","엘란트라","i30","i40","벨로스터","투스카니","티뷰론","스쿠프","에쿠스","아슬란","다이너스티","제네시스","제네시스 쿠페","마르샤","스텔라","프레스토","엑셀","포니","리베로","그레이스","솔라티","카운티","마이티","ST1"],"기아":["레이","모닝","K3","K5","K7","K8","K9","프라이드","스토닉","셀토스","니로","스포티지","쏘렌토","모하비","카니발","타스만","EV3","EV4","EV5","EV6","EV9","PV5","봉고","쏘울","스팅어","오피러스","로체","옵티마","크레도스","포르테","쎄라토","스펙트라","세피아","리오","아벨라","비스토","카렌스","카스타","레토나","록스타","엔터프라이즈","포텐샤","콩코드","캐피탈","엘란","프레지오","베스타"],"제네시스":["G70","G80","G90","EQ900","GV60","GV70","GV80","GV80 쿠페"],"르노코리아":["그랑 콜레오스","필랑트","아르카나","XM3","QM3","QM5","QM6","SM3","SM5","SM6","SM7","클리오","캡처","조에","트위지","마스터"],"KGM·쌍용":["티볼리","코란도","토레스","토레스 EVX","액티언","렉스턴","렉스턴 스포츠","무쏘","무쏘 EV","체어맨","카이런","이스타나","로디우스","코란도 투리스모","코란도 스포츠","액티언 스포츠","무쏘 스포츠"],"쉐보레·GM대우":["스파크","마티즈","트랙스","트레일블레이저","이쿼녹스","트래버스","타호","콜로라도","볼트 EV","볼트 EUV","볼트 PHEV","말리부","임팔라","알페온","크루즈","라세티","아베오","젠트라","칼로스","토스카","매그너스","레간자","누비라","라노스","르망","티코","프린스","브로엄","아카디아","스테이츠맨","베리타스","윈스톰","캡티바","올란도","레조","카마로","콜벳","다마스","라보","G2X"],"대창모터스":["다니고","다니고밴"],"마이브":["M1"],"디피코":["포트로"],"쎄보모빌리티":["CEVO-C"],"어울림":["스피라"]},"수입차":{"메르세데스-벤츠":["A클래스","B클래스","C클래스","E클래스","S클래스","CLA","CLS","CLE","CLK","CL","GLA","GLB","GLC","GLE","GLS","G클래스","GLK","GL","M클래스","R클래스","SL","SLK","SLC","AMG GT","SLS AMG","EQA","EQB","EQC","EQE","EQE SUV","EQS","EQS SUV","스프린터"],"BMW":["1시리즈","2시리즈","3시리즈","4시리즈","5시리즈","6시리즈","7시리즈","8시리즈","X1","X2","X3","X4","X5","X6","X7","XM","Z3","Z4","i3","i4","i5","i7","i8","iX","iX1","iX2","iX3","M2","M3","M4","M5","M6","M8"],"테슬라":["모델 3","모델 Y","모델 S","모델 X","사이버트럭"],"아우디":["A1","A3","A4","A5","A6","A7","A8","TT","R8","Q2","Q3","Q4 e-트론","Q5","Q6 e-트론","Q7","Q8","e-트론","e-트론 GT","A6 e-트론"],"폭스바겐":["골프","제타","파사트","아테온","티구안","투아렉","티록","폴로","비틀","시로코","CC","페이톤","이오스","ID.4","ID.5","아틀라스"],"볼보":["EX30","EX40","EC40","XC40","XC60","XC70","XC90","C30","C40","C70","S40","S60","S70","S80","S90","V40","V50","V60","V70","V90","850"],"렉서스":["ES","IS","GS","LS","CT","RC","LC","UX","NX","RX","RZ","LM","SC"],"토요타":["캠리","코롤라","아발론","크라운","프리우스","RAV4","시에나","하이랜더","알파드","86","GR86","GR 수프라","FJ 크루저","벤자","프리우스 C","프리우스 V"],"혼다":["어코드","시빅","CR-V","HR-V","파일럿","오딧세이","인사이트","CR-Z","레전드","크로스투어"],"미니":["쿠퍼","클럽맨","컨트리맨","컨버터블","에이스맨","페이스맨","쿠페","로드스터"],"포르쉐":["911","718 박스터","718 카이맨","박스터","카이맨","카이엔","마칸","파나메라","타이칸"],"랜드로버":["디펜더","디스커버리","디스커버리 스포츠","레인지로버","레인지로버 스포츠","레인지로버 벨라","레인지로버 이보크","프리랜더"],"지프":["랭글러","체로키","그랜드 체로키","컴패스","레니게이드","글래디에이터","패트리어트","커맨더","어벤저"],"포드":["익스플로러","익스페디션","머스탱","브롱코","레인저","퓨전","토러스","포커스","이스케이프","쿠가","몬데오","파이브헌드레드"],"링컨":["노틸러스","에비에이터","코세어","내비게이터","MKZ","MKS","MKC","MKX","MKT","타운카","컨티넨탈","LS"],"푸조":["206","207","208","2008","3008","5008","307","308","407","508","607","RCZ","408"],"폴스타":["폴스타 2","폴스타 4"],"BYD":["아토 3","씰","씨라이언 7","돌핀","T4K"],"캐딜락":["에스컬레이드","리릭","CT4","CT5","CT6","XT4","XT5","XT6","CTS","ATS","STS","DTS","SRX","BLS"],"GMC":["시에라"],"재규어":["XE","XF","XJ","XK","S타입","X타입","F타입","E페이스","F페이스","I페이스"],"닛산":["알티마","맥시마","리프","큐브","캐시카이","쥬크","무라노","패스파인더","로그","370Z","GT-R"],"인피니티":["G","M","EX","FX","JX","Q30","Q50","Q60","Q70","QX30","QX50","QX60","QX70","QX80"],"시트로엥":["C3 에어크로스","C4 칵투스","C4 피카소","그랜드 C4 피카소","C5 에어크로스","DS3","DS4","DS5"],"DS":["DS 3 크로스백","DS 4","DS 7 크로스백"],"피아트":["500","500C","500X","프리몬트"],"크라이슬러":["300C","세브링","PT 크루저","퍼시피카","그랜드 보이저","크로스파이어","200"],"닷지":["캘리버","니트로","다코타","어벤저"],"스바루":["레거시","아웃백","포레스터"],"미쓰비시":["랜서","랜서 에볼루션","아웃랜더","이클립스","파제로","RVR"],"스마트":["포투","포포"],"벤틀리":["컨티넨탈 GT","플라잉스퍼","벤테이가","뮬산","아르나지"],"롤스로이스":["고스트","팬텀","컬리넌","레이스","던","스펙터"],"마세라티":["기블리","콰트로포르테","르반떼","그레칼레","그란투리스모","그란카브리오","MC20"],"페라리":["296","488","458","F8","812","SF90","로마","포르토피노","푸로산게","캘리포니아","FF","GTC4루쏘","F12"],"람보르기니":["우루스","우라칸","아벤타도르","가야르도","레부엘토","무르시엘라고"],"애스턴마틴":["밴티지","DB9","DB11","DB12","DBX","뱅퀴시","라피드","DBS"],"맥라렌":["570S","600LT","650S","720S","750S","아투라","GT"],"로터스":["엘리스","엑시지","에보라","에미라","엘레트라","에메야"],"이네오스":["그레나디어"],"이스즈":["엘프","포워드"],"사브":["9-3","9-5","900","9000"]}};
+const defaultFinder={step:'browse',job:null,category:null};
+let current = history.state?.finder || defaultFinder;
+function keep(next){
+  current=next;
+  history.replaceState({...history.state,finder:next},'');
+}
+document.querySelectorAll('[data-choose-job]').forEach(button=>{
+  button.onclick=()=>{
+    keep({...current,job:Number(button.dataset.chooseJob)});
+    updateJobButtons();
+  };
+});
+function updateJobButtons(){
+  document.querySelectorAll('[data-choose-job]').forEach(button=>button.setAttribute('aria-pressed',String(Number(button.dataset.chooseJob)===current.job)));
+}
+function move(next) {
+  history.pushState({finder:next},'','#finder');
+  current=next;
+  display(true);
+}
+document.querySelectorAll('[data-intent]').forEach(button=>{
+ button.onclick=()=>move({...defaultFinder,job:Number(button.dataset.intent==='wheel'),direct:true});
+});
+function previous() {
+  if(current.step!=='browse') history.back();
+}
+function choose(item, category, name, fromRecord=false) {
+  if(item)selectRecord(item);
+  const job=!fromRecord && Number.isInteger(current.job) ? current.job : (item && !(services[item.id]||[0,1]).includes(0) ? 1 : 0);
+  if(current.step==='browse')keep({...current,category:category==='manual'?null:category});
+  const direct=!fromRecord && current.direct && job===0;
+  move({step:direct?'quote':'case',category,name,job,id:item?.id,post:item?.post,draftId:newDraft(),direct});
+}
+function optionButton(text,action){
+  const button=document.createElement('button');button.type='button';button.textContent=text;button.onclick=action;return button;
+}
+function renderCatalog(){
+  const market=current.market||'국산차', makers=catalog[market], maker=current.maker;
+  const tabs=$('#market'),list=$('#groups');tabs.replaceChildren();list.replaceChildren();
+  for(const region of Object.keys(catalog)){
+    const tab=optionButton(region,()=>move({...current,market:region,maker:null}));
+    tab.setAttribute('aria-pressed',String(region===market));tabs.append(tab);
+  }
+  $('#maker-back').hidden=!maker;
+  $('#maker-back').onclick=()=>move({...current,maker:null});
+  $('#maker-title').textContent=maker?maker+' 모델 선택':'제조사 선택';
+  if(!maker){
+    for(const name of Object.keys(makers))list.append(optionButton(name,()=>move({...current,maker:name})));
+    return;
+  }
+  for(const name of makers[maker]){
+    const item=matchModel(name,maker);
+    const button=optionButton(name,()=>choose(item,maker,maker+' '+name));
+    if(item){const tag=document.createElement('small');tag.textContent='작업 사진';button.append(tag);}
+    list.append(button);
+  }
+}
+$('#custom').onsubmit=event=>{
+  event.preventDefault();
+  const name=model.value.trim();
+  if(!name){model.focus();return;}
+  const item=matchModel(name);
+  choose(item,'manual',name);
+};
+let stageItem=cases.find(item=>item.id==='ev6');
+function showFrame(frame){
+  const photo=$('#stage-photo');
+  photo.src=assetPath(stageItem[frame]);
+  photo.alt=stageItem.name+' '+(frame==='wheel'?'휠 상세':'장착 차량');
+  document.querySelectorAll('[data-frame]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.frame===frame)));
+}
+function setStage(){
+  const chosen=current.step==='browse'?null:matchingRecord(current.job);
+  stageItem=chosen||cases.find(item=>item.id==='ev6');
+  $('#stage-kind').textContent=chosen?'선택한 차량의 장착 사례':'대표 장착 사례';
+  $('#stage-model').textContent=stageItem.id==='ev6'?'Kia EV6':stageItem.name;
+  $('#stage-spec').textContent=stageItem.spec;
+  showFrame('vehicle');
+}
+document.querySelectorAll('[data-frame]').forEach(button=>button.onclick=()=>showFrame(button.dataset.frame));
+function display(scroll=false){
+  const step=current.step;
+  $('#back-case').textContent=current.direct?'‹ 모델 선택으로 돌아가기':'‹ 장착 사례로 돌아가기';
+  setStage();
+  updateJobButtons();
+  if(step==='browse')renderCatalog();
+  $('#browse').hidden=step!=='browse';
+  $('#case-panel').hidden=step!=='case';
+  $('#quote').hidden=step!=='quote';
+  if(step!=='browse'){
+    document.querySelectorAll('[name=job]')[current.job??0].checked=true;
+    $('#trail').textContent=groups[current.category]||(current.category==='manual'?'직접 입력':current.category);
+    $('#car-title').textContent=current.name;
+    refresh();
+    if(step==='quote'){loadQuote();updateMessage();}
+  }
+  if(scroll){
+    const panel=step==='quote'?$('#quote'):step==='case'?$('#case-panel'):$('#browse');
+    panel.scrollIntoView({block:'start'});
+    const target=step==='browse' ? panel.querySelector('#groups button')||model : panel.querySelector('button');
+    if(target) target.focus({preventScroll:true});
+  }
+}
+window.addEventListener('popstate',()=>{current=history.state?.finder||defaultFinder;display(true);});
+$('#back-model').onclick=previous;
+$('#back-case').onclick=previous;
+function refresh() {
+  const wheel=current.job;
+  const job=jobLabels[current.job??0];
+  selectedCase=matchingRecord(wheel);
+  const sample=selectedCase;
+  const box = $('#results');
+  box.replaceChildren();
+  if(sample) {
+    const photos=document.createElement('div');
+    photos.className='sample-photos';
+    for(const [image,caption] of [[sample.vehicle,'장착 차량'],[sample.wheel,'휠·타이어 상세']]){
+      const button=document.createElement('button');button.type='button';button.className='expand-photo';button.setAttribute('aria-label',caption+' 크게 보기');const img=document.createElement('img');img.src=assetPath(image);img.alt=sample.name+' '+caption;button.append(img);button.onclick=()=>{selectRecord(sample);openPhoto(sample.photos.indexOf(image))};photos.append(button);
+    }
+    box.append(photos);
+    const variants=archive.filter(entry=>ledger[entry.post][0]===ledger[sample.post][0]).sort(newest).slice(0,3);
+    if(variants.length>1){
+      const row=document.createElement('div');row.className='case-options';
+      for(const entry of variants){
+        const button=optionButton(sampleLabel(entry),()=>{
+          keep({...current,id:entry.id,post:entry.post});selectRecord(entry);refresh();
+        });
+        button.setAttribute('aria-pressed',String(entry.post===sample.post));row.append(button);
+      }
+      box.append(row);
+    }
+    const facts=document.createElement('div');facts.className='case-facts';
+    const label=document.createElement('small');label.textContent='김포구래점 실제 작업 · '+job;facts.append(label);
+    const product=document.createElement('strong');product.textContent=sample.spec;facts.append(product);
+    const note=document.createElement('p');note.textContent=cleanStory(sample);facts.append(note);
+    box.append(facts);
+    const source=document.createElement('a');source.href='https://m.blog.naver.com/gimpotire/'+sample.post;source.target='_top';source.textContent='블로그 원문';box.append(source);const open=optionButton('홈에서 작업 사진 전체 보기',()=>{selectRecord(sample);openPhoto(0)});open.className='primary';box.append(open);
+  } else {
+    const note=document.createElement('p');note.textContent='이 작업의 등록 사진이 없습니다. 모델과 연식을 알려주시면 매장에서 장착 가능 규격과 재고를 확인합니다.';box.append(note);
+  }
+  const button=document.createElement('button');button.className='primary';button.textContent=current.name+' '+job+' 견적·방문 문의';
+  button.onclick=()=>{if(!current.draftId)keep({...current,draftId:newDraft()});move({...current,step:'quote'});};
+  box.append(button);
+
+}
+function assetPath(image){return extraPhotos[image]||'assets/'+image+'.jpg';}
+function updateMessage(){
+  const job=jobLabels[current.job??0];
+  const ref=selectedCase && $('#include-case').checked ? '참고 작업 사례(동일 장착 요청 아님): '+selectedCase.name+' / '+selectedCase.spec : '';
+  const parts=[current.name,job];
+  $('#selection').textContent=parts.join(' · ');
+  const msg=['타이어명가 김포구래점 장착 견적 문의',...parts,ref,$('#year').value && '연식 '+$('#year').value,'수량 '+$('#quantity').value,$('#visit-day').value && '희망 방문일 '+$('#visit-day').value,'재고와 장착비 포함 총액, 가능한 방문 시간을 알려주세요.'].filter(Boolean).join('\n');
+  $('#message').value=msg;
+  const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
+  $('#sms').href='sms:01062600277'+(ios?'&':'?')+'body='+encodeURIComponent(msg);
+  $('#quote-status').textContent='';
+}
+
+document.querySelectorAll('[name=job]').forEach((input,job)=>input.onchange=()=>{current={...current,job};history.replaceState({finder:current},'');setStage();refresh();});
+document.querySelectorAll('.quote-fields input,.quote-fields select').forEach(input=>{input.addEventListener('input',saveQuote);input.addEventListener('change',saveQuote);});
+$('#include-case').onchange=saveQuote;
+$('#copy-quote').onclick=async()=>{try{await navigator.clipboard.writeText($('#message').value);$('#quote-status').textContent='문의 내용을 복사했습니다.';}catch{$('#message').focus();$('#message').select();$('#quote-status').textContent='선택된 문의 내용을 복사하세요.';}};
+const grouped=new Map();
+for(const [post,[car,date,spec]] of Object.entries(ledger)){
+ if(!grouped.has(car))grouped.set(car,[]);
+ grouped.get(car).push({post,date,spec});
+}
+for(const list of grouped.values())list.sort(newest);
+$('#archive-count').textContent=grouped.size+'개 차종 · 홈에서 보는 작업 '+archive.length+'건 · 실제 사진 '+archive.reduce((sum,e)=>sum+e.photos.length,0)+'장';
+function renderRecent(car){
+ $('#recent-car').textContent=car;
+ const bar=$('#record-variants');bar.replaceChildren();
+ const older=$('#older-records'),list=$('#older-list'),entries=grouped.get(car);
+ older.hidden=entries.length<=3;
+ if(older.dataset.car!==car)older.open=false;
+ older.dataset.car=car;
+ older.querySelector('summary').textContent='이전 작업 '+Math.max(0,entries.length-3)+'건 보기';
+ list.replaceChildren();
+ for(const [i,entry] of entries.entries()){
+   const local=archive.find(c=>c.post===entry.post);
+   const el=optionButton('',()=>{if(local){selectRecord(local);openPhoto(local.photos.indexOf(local.vehicle));}});
+   el.dataset.post=entry.post;
+   if(local){
+     const preview=document.createElement('span');preview.className='job-preview';
+     for(const key of [local.vehicle,local.wheel]){
+       const img=document.createElement('img');img.src=assetPath(key);img.alt='';img.loading='lazy';preview.append(img);
+     }
+     el.append(preview);
+   }
+   const caption=document.createElement('span');caption.className='job-caption';
+   const spec=document.createElement('strong');spec.textContent=entry.spec;
+   const meta=document.createElement('small');meta.textContent=entry.date.replaceAll('-','.')+(local?' · 사진 '+local.photos.length+'장':'');
+   caption.append(spec,meta);el.append(caption);
+   if(!local){el.disabled=true;el.textContent+=' · 사진 준비 중';}
+   el.setAttribute('aria-pressed',String(!!local&&record?.post===entry.post));
+   (i<3?bar:list).append(el);
+ }
+}
+function selectGroup(car){
+ const local=archive.filter(c=>ledger[c.post][0]===car).sort(newest)[0];
+ if(local){selectRecord(local);return;}
+ record=null;$('.record-layout').hidden=true;renderRecent(car);
+}
+let record=casper;
+let photoIndex=0;
+const viewer=$('#photo-view');
+function flip(direction){selectPhoto((photoIndex+direction+record.photos.length)%record.photos.length);}
+let viewerTrigger=null;function openPhoto(index){viewerTrigger=document.activeElement===document.body?$('#open-main'):document.activeElement;selectPhoto(Math.max(0,index));viewer.showModal();document.body.classList.add('modal-open');$('#close-photo').focus();}viewer.addEventListener('close',()=>{document.body.classList.remove('modal-open');viewerTrigger?.focus({preventScroll:true});});$('#viewer-whole').onclick=()=>selectPhoto(record.photos.indexOf(record.vehicle));
+$('#open-main').onclick=()=>openPhoto(photoIndex);
+$('#open-detail').onclick=()=>openPhoto(record.photos.indexOf(record.wheel));
+$('#prev-photo').onclick=()=>flip(-1);
+$('#next-photo').onclick=()=>flip(1);
+$('#close-photo').onclick=()=>viewer.close();
+viewer.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();flip(e.key==='ArrowRight'?1:-1);}};
+let touchStart=null;
+$('#large-photo').addEventListener('touchstart',e=>{touchStart=e.touches.length===1?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null},{passive:true});
+$('#large-photo').addEventListener('touchend',e=>{if(touchStart){const dx=e.changedTouches[0].clientX-touchStart.x,dy=e.changedTouches[0].clientY-touchStart.y;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3)flip(dx<0?1:-1);}touchStart=null},{passive:true});
+viewer.onclick=e=>{if(e.target===viewer)viewer.close();};
+function selectPhoto(index){
+  const photo=$('#record-photo');
+  photo.src=assetPath(record.photos[index]);
+  photo.alt=record.name+' 장착 사진 '+(index+1);
+  photoIndex=index;
+  $('#large-photo').src=photo.src;$('#large-photo').alt=photo.alt;
+  $('#photo-caption').textContent=record.name+' · '+(index+1)+' / '+record.photos.length;
+  $('#whole-view').setAttribute('aria-pressed',String(record.photos[index]===record.vehicle));
+  $('#wheel-view').setAttribute('aria-pressed',String(record.photos[index]===record.wheel));
+  [...$('#record-thumbs').children].forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+}
+function selectRecord(item){
+  record=item;
+  const car=ledger[item.post][0];
+  $('#archive-models').value=car;$('.record-layout').hidden=false;renderRecent(car);
+  $('#wheel-detail').src=assetPath(item.wheel);$('#wheel-detail').alt=item.name+' 장착 휠 디테일';
+  $('#record-brand').textContent=ledger[item.post][0]+' · '+ledger[item.post][1].replaceAll('-','.');
+  $('#record-title').textContent=item.name;
+  $('#record-fit').textContent=ledger[item.post][2];
+  $('#record-story').textContent=cleanStory(item);
+  $('#record-blog').href='https://m.blog.naver.com/gimpotire/'+item.post;
+  $('#record-quote').textContent=item.name+' 장착 견적 문의';
+
+  const strip=$('#record-thumbs');strip.replaceChildren();
+  item.photos.forEach((name,index)=>{
+    const button=document.createElement('button');
+    button.setAttribute('aria-label',item.name+' 사진 '+(index+1)+' 보기');
+    const image=document.createElement('img');image.alt='';image.src=assetPath(name);
+    button.append(image);button.onclick=()=>openPhoto(index);strip.append(button);
+  });
+  selectPhoto(item.photos.indexOf(item.vehicle));
+}
+for(const car of [...grouped.keys()].sort((a,b)=>a.localeCompare(b,'ko'))){
+ $('#archive-models').add(new Option(car,car));
+}
+$('#archive-models').onchange=e=>selectGroup(e.target.value);
+$('#whole-view').onclick=()=>selectPhoto(record.photos.indexOf(record.vehicle));
+$('#wheel-view').onclick=()=>selectPhoto(record.photos.indexOf(record.wheel));
+$('#record-quote').onclick=()=>choose(record,record.category,record.name,true);
+selectGroup('캐스퍼 가솔린');
+display();
+
+</script></body></html>
